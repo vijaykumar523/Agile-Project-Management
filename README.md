@@ -170,12 +170,7 @@ AI assistance was used to help draft and review implementation ideas, React form
 - SQLite stores sessions, with HttpOnly session cookies (Secure in production).
 - Authentication middleware, login throttling, CSRF checks, Helmet headers and validation are implemented.
 - Automatically created legacy/demo accounts use random undisclosed passwords, not shared default credentials. Existing database users are not reset by this change.
-
-
 See `docs/SECURITY_AUDIT.md` for the current security status and archived findings.
-## Project Demo Video
-
-https://github.com/user-attachments/assets/eac5ea23-8067-44e7-9804-ba828d8c380b
 
 
 
